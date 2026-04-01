@@ -1,3 +1,71 @@
-The rise of generative AI, led by models like GPT-4, is transforming marketing by enabling scalable, personalized, and adaptive content creation. This paper responds to Expleo’s proposed topic through a structured analysis, culminating in clear research and system development goals. It explores past-year trends, current market dynamics, and competitor positioning to extract actionable insights. From these, top ten most popular tailored content formats are generated, each aligned with Expleo’s strategic goals: brand positioning, talent acquisition, and client engagement. Each format outlines its purpose, target audience, delivery strategy, and priority. Additionally, a Lightweight Content Generation Tool powered by OpenAI’s latest model is developed, enabling structured content output via minimal input. Validation results, sample outputs, and strategic recommendations on AI-driven precision marketing conclude the study.
+## Overview
 
-Before using this lightweight content generation tool, you will need to purchase or top up an OpenAI service plan. Once activated, you can access the latest GPT model to generate concise prompts for marketing strategy content creation, with the option to adjust the code as required. Building on these outputs, the marketing team can then integrate their own unique ideas to enhance the content, and subsequently leverage other content generators to quickly produce eye-catching blog posts, posters, and more. Together, this forms a complete, sustainable AI-driven marketing cycle for your reference.
+Amid a demanding schedule of lectures, labs, projects, and presentations from February to August, I developed a lightweight tool to streamline content creation.
+For a more advanced and production-ready version, please refer to my other GitHub repository.
+
+---
+
+## Background
+
+The rise of generative AI, led by models like GPT-4, is transforming marketing by enabling scalable, personalized, and adaptive content creation.  
+
+This project responds to Expleo’s proposed topic through a structured analysis, defining clear research and system development objectives.
+
+It explores:
+- Recent trends in generative AI (past year)
+- Current market dynamics
+- Competitor positioning  
+
+Based on these insights, the project identifies the **top 10 most effective tailored content formats**, aligned with Expleo’s strategic goals:
+- Brand positioning  
+- Talent acquisition  
+- Client engagement  
+
+Each format includes:
+- Purpose  
+- Target audience  
+- Delivery strategy  
+- Priority level  
+
+---
+
+## Tool
+
+A **Lightweight Content Generation Tool**, powered by OpenAI’s latest models, is developed to generate structured marketing content from minimal input.
+
+The project also includes:
+- Validation results  
+- Sample outputs  
+- Strategic recommendations  
+
+These collectively demonstrate how AI can support precision marketing.
+
+---
+
+## Usage
+
+Before using this tool, you will need an active OpenAI API plan.
+
+Once set up, you can:
+1. Use the tool to generate structured prompts for marketing content  
+2. Customize and refine outputs as needed  
+3. Combine results with other tools to create:
+   - Blog posts  
+   - Posters  
+   - Marketing materials  
+
+---
+
+## Vision
+
+This workflow enables a **sustainable, AI-driven marketing cycle**, where:
+- AI accelerates content generation  
+- Teams refine and enhance creativity  
+- Outputs scale efficiently across channels  
+
+---
+
+## Note
+
+This repository contains a lightweight version.  
+For a more complete, production-ready system, please refer to my main GitHub profile.
